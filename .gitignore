@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+akun_spotify.txt
+config.json
